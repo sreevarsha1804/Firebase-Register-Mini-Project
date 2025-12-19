@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Firebase Register</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Register</h2>
+
+    <input
+      type="text"
+      id="username"
+      placeholder="Enter Username"
+    >
+
+    <input
+      type="email"
+      id="email"
+      placeholder="Enter Email Id"
+    >
+
+    <input
+      type="password"
+      id="password"
+      placeholder="Enter Password"
+    >
+
+    <input
+      type="password"
+      id="Repassword"
+      placeholder="Re-enter Password"
+    >
+
+    <button onclick="registerUser()">Register</button>
+
+    <p id="msg"></p>
+  </div>
+
+  <!-- Firebase JS -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
